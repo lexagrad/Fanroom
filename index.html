@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minecraft Сервер "Fanroom"</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f0f8ff; /* Светлый голубой фон */
+            color: #333;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        .container {
+            width: 80%;
+            margin: 30px auto;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: #4682b4; /* Стальной синий заголовок */
+            margin-bottom: 20px;
+        }
+        .server-info {
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+        .server-info p {
+            margin-bottom: 10px;
+        }
+        .ip-address {
+            font-weight: bold;
+            color: #dc143c; /* Темно-красный IP */
+            font-size: 1.2em;
+        }
+        .version {
+            font-style: italic;
+        }
+        .staff-list {
+            margin-top: 20px;
+        }
+        .staff-list h2 {
+            color: #5f9ea0; /* Цвет заголовка списка персонала */
+            margin-bottom: 10px;
+        }
+        .staff-list ul {
+            list-style: none;
+            padding: 0;
+        }
+        .staff-list li {
+            margin-bottom: 5px;
+        }
+        .shop-section {
+            margin-top: 30px;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+        }
+        .shop-section h2 {
+            color: #2e8b57; /* Цвет заголовка раздела магазина */
+            margin-bottom: 15px;
+        }
+        .shop-item, .case-item {
+            display: inline-block;
+            margin: 15px;
+            padding: 15px;
+            border: 1px dashed #daa520; /* Золотистая пунктирная рамка */
+            border-radius: 8px;
+            background-color: #fdf5e6; /* Светлый фон для товаров */
+            width: 200px;
+            vertical-align: top;
+        }
+        .case-item {
+            border-color: #a0522d; /* Коричневая рамка для кейсов */
+            background-color: #f5deb3; /* Светло-коричневый фон */
+        }
+        .shop-item h3, .case-item h3 {
+            color: #b8860b; /* Цвет заголовка товара */
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+        .case-item h3 {
+            color: #8b4513; /* Темно-коричневый заголовок */
+        }
+        .shop-item p, .case-item p {
+            margin-bottom: 8px;
+        }
+        .price {
+            font-weight: bold;
+            color: #ff4500; /* Оранжево-красная цена */
+        }
+        .coins {
+            font-weight: bold;
+            color: #ffd700; /* Золотой цвет для монет */
+        }
+        .telegram-link {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 15px;
+            background-color: #2ca5e2; /* Цвет Telegram */
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        .telegram-link:hover {
+            background-color: #1e73a8;
+        }
+        .case-item ul {
+            list-style: disc;
+            margin-left: 20px;
+            text-align: left;
+            font-size: 0.9em;
+        }
+        .case-item li {
+            margin-bottom: 5px;
+        }
+        .donation-section {
+            margin-top: 30px;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+        }
+        .donation-section h2 {
+            color: #8a2be2; /* Фиолетовый цвет для раздела доната */
+            margin-bottom: 15px;
+        }
+        .donation-widget iframe {
+            border: none;
+            width: 100%;
+            max-width: 400px; /* Ограничение ширины виджета */
+            height: 180px; /* Высота виджета */
+            margin: 20px auto;
+            display: block; /* Центрирование iframe */
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Добро пожаловать на сайт Fanroom!</h1>
+        <p><strong>Всем привет!</strong> Этот сайт создан для того, чтобы помочь или поиграть на нашем проекте города майнкрафт >.<</p>
+
+        <div class="server-info">
+            <h2>Информация о сервере:</h2>
+            <p><strong>IP-адрес:</strong> <span class="ip-address">Fanroom.aternos.me</span></p>
+            <p><strong>Версия:</strong> <span class="version">1.21.11</span></p>
+        </div>
+
+        <div class="staff-list">
+            <h2>Наш состав:</h2>
+            <ul>
+                <li><strong>Админы:</strong> kokhhr123, nastast</li>
+                <li><strong>Стажёры:</strong> 2</li>
+                <li><strong>Опки:</strong> 1</li>
+            </ul>
+        </div>
+
+        <p><strong>Всегда ждём на нашем сервере!</strong></p>
+
+        <a href="https://t.me/fanroomsmine" class="telegram-link" target="_blank">Наш Telegram-канал</a>
+
+        <div class="shop-section">
+            <h2>Магазин сервера</h2>
+            <!-- Товары, которые можно купить -->
+            <div class="shop-item">
+                <h3>Hero</h3>
+                <p>Стоимость:</p>
+                <p><span class="price">50</span> руб.</p>
+            </div>
+            <div class="shop-item">
+                <h3>1000 руби</h3>
+                <p>Стоимость:</p>
+                <p><span class="price">300</span> руб.</p>
+            </div>
+          <div class="shop-item">
+                <h3>500 руби</h3>
+                <p>Стоимость:</p>
+                <p><span class="price">150</span> руб.</p>
+            </div>
+            <div class="shop-item">
+                <h3>Барон</h3>
+                <p>Стоимость:</p>
+                <p><span class="price">100</span> руб.</p>
+            </div>
+            <div class="shop-item">
+                <h3>Герцог</h3>
+                <p>Стоимость:</p>
+                <p><span class="price">200</span> руб.</p>
+            </div>
+             <div class="shop-item">
+                <h3>Драгон</h3>
+                <p>Стоимость:</p>
+                <p><span class="price">300</span> руб.</p>
+            </div>
+             <div class="shop-item">
+                <h3>Зевс</h3>
+                <p>Стоимость:</p>
+                <p><span class="price">500</span> руб.</p>
+            </div>
+            <!-- Существующий товар: Титул -->
+            <div class="shop-item">
+                <h3>Титул (мини кейсик)</h3>
+                <p>Стоимость:</p>
+                <p><span class="price">59</span> руб.</p>
+            </div>
+            <!-- Существующий товар: Кейс "Удача Города" -->
+            <div class="case-item">
+                <h3>Кейс с титулами</h3>
+                <p>Шанс получить любой титул!</p>
+                <ul>
+                    <li> Королевский Строитель</li>
+                    <li> Хранитель Портала</li>
+                    <li> Мастер-Алхимик</li>
+                    <li> Денежный Мешок</li>
+                    <li> Герой Незерин</li>
+                    <li> Легенда Майнкрафт</li>
+                    <li> Император Города</li>
+                    <li> Стихийный Магистр</li>
+                    <li> Меткий Стрелок</li>
+                    <li> Рука Мастера</li>
+                </ul>
+                <p>Стоимость <span class="price">150</span> руб.</p>
+            </div>
+            <!-- Новый донат кейс -->
+            <div class="case-item">
+                <h3>Донат кейс </h3>
+                <p>Шанс получить лучший ранг!</p>
+                <ul>
+                    <li> Hero</li>
+                    <li> Барон</li>
+                    <li> Герцог</li>
+                    <li> Драгон</li>
+                    <li> Зевс</li>
+                    <li> 500 руби (донат валюта сервера)</li>
+                    <li> Админ (на 10 секунд)</li>
+                </ul>
+                <p>Стоимость <span class="price">200</span> руб.</p>
+            </div>
+        </div>
+        <div class="donation-section">
+            <h2>ОБЯЗАТЕЛЬНО ПРОЧИТАТЬ!</h2>
+            <p>ОБЯЗАТЕЛЬНО МЫ МОЖЕМ НЕ ВЕРНУТЬ ВАШИ ДЕНЬГИ ВСЕ НИЖЕ!!!</p>
+            <div class="donation-widget">
+                <p>При оплате вы соглашаетесь, что если вы не выполните условия ниже, ваши деньги нельзя будет вернуть.</p>
+                <p>Не забудьте указать свой юзернейм Telegram и свой ник в Minecraft. Деньги вернуть нельзя!</p>
+                <p>ПРИ ОПЛАТЕ ВЫ СОГЛАШАЕТЕСЬ С ТЕМ ЧТО ЕСЛИ ВЫ НЕ ВЫПОЛНИЛИ УСЛОВИЯ ВЫШЕ ДЕНЬГИ ВАМ НЕ ВЕРНУТ.</p>
+                <p>ЕСЛИ ВЫ НЕ ВЫПОЛНИЛИ УСЛОВИЯ ТО ОБРАТИТЕСЬ В ПОДДЕЖКУ (тг канал комменты).</p>
+                <p><b>Для оплаты:</b></p>
+                <pre><iframe src="https://www.donationalerts.com/r/nastast"></iframe></pre>
+                <p><b>Ваш публичный URL:</b> <a href="https://www.donationalerts.com/r/nastast" target="_blank">https://www.donationalerts.com/r/nastast</a></p>
+            </div>
+            <p>Все донаты будут отображаться в реальном времени!</p>
+        </div>
+    </div>
+</body>
+</html>
